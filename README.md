@@ -1,10 +1,10 @@
 # consort
 A Stata command to flexibly create vertical flowcharts and CONSORT-like diagrams.
 
-The `consort` command provides a simple way to build a vertical flowchart, or a CONSORT-like flow diagram.
+The `consort` command provides a simple way to build a publication-ready vertical flowchart, or a CONSORT-type patient allocation diagram.
 All diagram nodes are added step-by-step, and the user has full control over the contents of the data presented.
 The flowchart is created as a standard Stata graph, and can be exported in any format supported by Stata.
-The default output can be modified by added arrows and plots (e.g. for additional textboxes).
+The default output can be modified by added arrows and plots (e.g. for additional custom textboxes or trial logo).
 
 To install the command, run the following command in Stata:
 ##
