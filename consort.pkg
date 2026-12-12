@@ -6,7 +6,7 @@ d The flowchart is created as a standard Stata graph, and can be exported in any
 d The default output can be modified by added arrows and plots (e.g. for textboxes).
 d 
 d Program by Barna Szabó-Söderberg
-d Distribution-Date: 2026.10.05
+d Distribution-Date: 20261211
 f consort.ado
 f consort.sthlp
 f consort_node.class
